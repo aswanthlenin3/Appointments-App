@@ -1,0 +1,88 @@
+/* Write your CSS here */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(#9796f0, #fbc7d4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Roboto;
+}
+
+.appointments-container {
+  background-color: #ffffff;
+  padding: 30px;
+  width: 80%;
+  border-radius: 10px;
+}
+
+.top-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  margin-top: 10px;
+  color: #b5b7c4;
+}
+
+input {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #b5b7c4;
+  border-radius: 4px;
+}
+
+.add-btn {
+  margin-top: 15px;
+  background-color: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 8px;
+  width: 70px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.appointments-img {
+  width: 300px;
+}
+
+hr {
+  margin: 20px 0;
+}
+
+.appointments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter {
+  border: 1px solid #9897f0;
+  background: transparent;
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: #9897f0;
+}
+
+.active-filter {
+  border: none;
+  background: #9897f0;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.appointments-list {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
